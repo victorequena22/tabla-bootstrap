@@ -45,7 +45,7 @@ export default function Paginador({ row, mostrar, itens, style, bodyStyle }: Pro
     <Row className='d-flex flex-row w-100 p-0 m-0' style={style}>
       <BodyContent />
       <Row className='d-flex flex-row w-100  p-0 m-0'>
-        <div className='m-1 mr-auto' />
+        <div className='m-1 me-auto' />
         <Paginacion
           key={`page${Math.random()}`}
           page={page}

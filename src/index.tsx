@@ -9,6 +9,15 @@ import Paginador from './Tabla/Paginador'
 import Th from './Tabla/Th'
 import { THFila, THInput } from './THFila/THFila'
 export {
-    CardBuscadorAvanzado, CardBuscadorAvanzadoLateral, CardBuscador, ModalBusqueda,
-    Tabla, Paginacion, Paginador, THFila, Th, THInput, Body,
+  CardBuscadorAvanzado,
+  CardBuscadorAvanzadoLateral,
+  CardBuscador,
+  ModalBusqueda,
+  Tabla,
+  Paginacion,
+  Paginador,
+  THFila,
+  Th,
+  THInput,
+  Body,
 }

@@ -12,7 +12,7 @@ export default class CardBuscador<p = {}> extends Tabla<p> {
     return (
       <>
         <Button
-          className='float-right'
+          className='float-end'
           onClick={() => {
             this.setState({ modal: true })
           }}
@@ -42,24 +42,19 @@ export default class CardBuscador<p = {}> extends Tabla<p> {
   Buscador() {
     return (
       <Row className='d-flex' style={{ paddingBottom: '15px' }}>
-        <Col md={9} className='mr-auto'>
+        <Col md={9} className='me-auto'>
           <InputGroup>
-            <InputGroup.Prepend>
-              <InputGroup.Text>{this.buscarLabel}</InputGroup.Text>
-            </InputGroup.Prepend>
+            <InputGroup.Text>{this.buscarLabel}</InputGroup.Text>
             <InputText name='buscar' upper setData={this.setState} update='buscar' value={this.state.buscar} />
-            <InputGroup.Append>
-              <Button variant='primary'>
-                <i className='fa fa-search'></i> BUSCAR
-              </Button>
-            </InputGroup.Append>
+            <Button variant='primary'>
+              <i className='fa fa-search'></i> BUSCAR
+            </Button>
           </InputGroup>
         </Col>
       </Row>
     )
   }
-  // eslint-disable-next-line @typescript-eslint/no-empty-function
-  set() { }
+  set() {}
   componentDidMount() {
     this.set()
   }

@@ -8,7 +8,7 @@ interface State {
   itens: any[]
   buscar: string
   by: string
-  orden:  'desc' | 'asc'
+  orden: 'desc' | 'asc'
   modal: boolean
   open: boolean
   aux: boolean
@@ -44,15 +44,18 @@ export default class Tabla<p = any> extends React.Component<p, State> {
   Buscador() {
     return (
       <InputGroup style={{ paddingBottom: '15px' }}>
-        <InputGroup.Prepend>
-          <InputGroup.Text>{this.buscarLabel}</InputGroup.Text>
-        </InputGroup.Prepend>
-        <InputText name='buscar' className='form-control' upper setData={this.setState} update='buscar' value={this.state.buscar} />
-        <InputGroup.Append>
-          <Button variant='primary'>
-            <span className='fa fa-search'></span> BUSCAR
-          </Button>
-        </InputGroup.Append>
+        <InputGroup.Text>{this.buscarLabel}</InputGroup.Text>
+        <InputText
+          name='buscar'
+          className='form-control'
+          upper
+          setData={this.setState}
+          update='buscar'
+          value={this.state.buscar}
+        />
+        <Button variant='primary'>
+          <span className='fa fa-search'></span> BUSCAR
+        </Button>
       </InputGroup>
     )
   }
@@ -94,11 +97,19 @@ export default class Tabla<p = any> extends React.Component<p, State> {
     return this.ordenar()
   }
   busqueda() {
-    const { state: { buscar }, buscarEn, fechas } = this
-    return busqueda(this.getItens(), buscar, buscarEn, fechas);
+    const {
+      state: { buscar },
+      buscarEn,
+      fechas,
+    } = this
+    return busqueda(this.getItens(), buscar, buscarEn, fechas)
   }
   ordenar() {
-    const { state: { by, orden }, busqueda, fechas } = this
-    return ordenar(busqueda(), by, orden, fechas);
+    const {
+      state: { by, orden },
+      busqueda,
+      fechas,
+    } = this
+    return ordenar(busqueda(), by, orden, fechas)
   }
 }
